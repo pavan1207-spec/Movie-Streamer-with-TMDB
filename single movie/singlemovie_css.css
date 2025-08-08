@@ -1,0 +1,39 @@
+body {
+  color: white;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size:cover;
+  height: 80vh;
+  margin: 0;
+  overflow: hidden;
+  position: relative;
+}
+
+/* Gradient overlay on the left */
+.gradient-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 40%; /* Adjust width to your liking */
+  height: 100%;
+  background: linear-gradient(to right, rgba(0, 0, 0, 0.9), transparent);
+  z-index: 1;
+  pointer-events: none;
+}
+
+/* Content goes on top of the gradient */
+.details, .go-back {
+  position: relative;
+  z-index: 2;
+  padding-left: 80px;
+  width: 30%;
+}
+
+.go-back{
+    margin-top:50px;
+}
+
+.details{
+      margin-top: 200px;
+
+}

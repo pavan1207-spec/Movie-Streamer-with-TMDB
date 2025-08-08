@@ -1,0 +1,46 @@
+*{
+  padding: 0px;
+  margin: 0px;
+  box-sizing: border-box;
+}
+
+body{
+  background-color: rgb(26, 20, 20);
+}
+/* banner */
+.banner{
+  background-image: url(./img/banner/bg.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  height: 100vh;
+}
+
+/* movie card */
+.movieCard {
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.6); /* Dark smooth shadow */
+  border-radius: 10px; /* Optional: rounded corners */
+  overflow: hidden;    /* Keeps images inside rounded corners */
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.movieCard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.8); /* Elevated shadow on hover */
+}
+
+.side-content{
+  margin-left: 60px;
+  margin-top: 200px;
+  width: 30%;
+}
+
+.movie-img {
+  width: 200px;
+  height: 300px; 
+  object-fit: cover; /* Crops the image */
+  border-radius: 8px;
+}
+
+
